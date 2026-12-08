@@ -1,0 +1,40 @@
+.patterns-result {
+  margin-top: 1rem;
+}
+
+.patterns-summary {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.patterns-summary-item {
+  flex: 1 1 260px;
+  background: var(--white);
+  border: 1px solid var(--tint);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+}
+
+.patterns-summary-item p {
+  margin: 0.35rem 0 0;
+  font-size: 0.92rem;
+}
+
+.patterns-log {
+  background: var(--surface-dark);
+  color: var(--white);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin: 0.5rem 0 0;
+  font-family: var(--font-num);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+.patterns-log-line {
+  padding: 0.1rem 0;
+}

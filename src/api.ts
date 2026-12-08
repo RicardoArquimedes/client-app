@@ -1,4 +1,4 @@
-import type { Client, Product, Sale, SaleDetailInput } from "./types";
+import type { Client, PatronesDemoResult, Product, Sale, SaleDetailInput } from "./types";
 
 // Defaults to the local backend. To test against a deployed backend
 // (Render, etc.), create a .env file with: VITE_API_BASE_URL=https://your-url
@@ -54,4 +54,9 @@ export function checkAvailability(productId: string) {
   return fetch(`${BASE_URL}/api/bodega/disponibilidad/${productId}`).then((r) =>
     handle<{ idProducto: string; disponible: number }>(r)
   );
+}
+
+// Patrones GoF (unidad 4) - flujo de ensamblaje de un pedido
+export function runPatronesDemo() {
+  return fetch(`${BASE_URL}/api/patrones/demo`).then((r) => handle<PatronesDemoResult>(r));
 }

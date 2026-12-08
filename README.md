@@ -6,6 +6,7 @@ Cliente web para el rol **vendedor** del caso PoliMarket (Actividad Sumativa U2 
 
 - **RF1** — Consultar y otorgar autorización a un vendedor (`GET/POST /api/rrhh/*`).
 - **RF2** — Listar productos disponibles y registrar una venta (`GET /api/bodega/productos`, `GET /api/ventas/clientes`, `POST /api/ventas`).
+- **Unidad 4** — Pestaña "Patrones": ejecuta el flujo de un pedido en el que colaboran los seis patrones GoF aplicados a PoliMarket (Proxy, Facade, Factory Method, Observer, Command y Strategy) y muestra el registro paso a paso (`GET /api/patrones/demo`).
 
 ## Requisitos previos
 

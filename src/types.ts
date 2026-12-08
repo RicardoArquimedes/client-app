@@ -41,3 +41,9 @@ export interface Sale {
 export interface ApiError {
   error: string;
 }
+
+export interface PatronesDemoResult {
+  log: string[];
+  mensajePedido: string;
+  mensajeDespacho: string;
+}

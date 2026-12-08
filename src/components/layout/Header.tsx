@@ -23,6 +23,9 @@ export function Header({ activeTab, onTabChange }: HeaderProps) {
         <button className={activeTab === "history" ? "active" : ""} onClick={() => onTabChange("history")}>
           Historial
         </button>
+        <button className={activeTab === "patterns" ? "active" : ""} onClick={() => onTabChange("patterns")}>
+          Patrones
+        </button>
       </nav>
     </header>
   );
