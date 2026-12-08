@@ -1,0 +1,74 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+/* ---------- Barra superior ---------- */
+
+.topbar {
+  background: var(--surface-dark);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.75rem;
+  height: 3.75rem;
+}
+
+.topbar .brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: 0.01em;
+}
+
+.topbar .brand svg {
+  border-radius: 7px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.15);
+}
+
+.topbar nav {
+  display: flex;
+  gap: 1.75rem;
+  height: 100%;
+}
+
+.topbar nav button {
+  all: unset;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: rgba(255, 255, 255, 0.62);
+  font-family: var(--font-ui);
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  padding: 0 0.1rem;
+}
+
+.topbar nav button:hover {
+  color: var(--white);
+}
+
+.topbar nav button.active {
+  color: var(--white);
+  border-bottom-color: var(--accent);
+}
+
+/* ---------- Pie de página ---------- */
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.75rem;
+  border-top: 1px solid var(--tint);
+  color: var(--line);
+  font-size: 0.8rem;
+}

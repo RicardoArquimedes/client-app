@@ -1,0 +1,195 @@
+/* ---------- Panel ---------- */
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(9, 35, 39, 0.06);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--white);
+  box-shadow: 0 1px 2px rgba(9, 35, 39, 0.04), 0 8px 24px rgba(9, 35, 39, 0.06);
+}
+
+.panel-brand {
+  background: radial-gradient(120% 180% at 0% 0%, var(--accent) 0%, var(--surface-dark) 55%);
+  color: var(--white);
+  padding: 2rem 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.panel-title {
+  color: var(--white);
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  margin: 0 0 0.45rem;
+}
+
+.panel-tagline {
+  margin: 0;
+  max-width: 28rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-family: var(--font-num);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  white-space: nowrap;
+}
+
+.pill-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.pill.si .pill-dot {
+  background: #5be3d8;
+  box-shadow: 0 0 0 3px rgba(91, 227, 216, 0.25);
+}
+
+.panel-section {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.panel-section + .panel-section {
+  border-top: 1px solid var(--page-bg);
+}
+
+.section-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.section-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  flex: 1 1 18rem;
+}
+
+.section-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: rgba(0, 169, 165, 0.1);
+  color: var(--surface-dark);
+}
+
+.section-title {
+  display: block;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.section-hint {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--line);
+  margin-top: 0.15rem;
+}
+
+.section-content {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.9rem;
+  flex: 0 0 16rem;
+  width: 100%;
+  max-width: 16rem;
+}
+
+.section-content .field {
+  width: 100%;
+}
+
+.section-content input {
+  width: 100%;
+}
+
+.section-content button {
+  width: 100%;
+}
+
+@media (max-width: 640px) {
+  .section-content {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+}
+
+.input-code {
+  font-family: var(--font-num);
+  letter-spacing: 0.06em;
+  font-weight: 600;
+}
+
+/* ---------- Insignia de estado ---------- */
+
+.status-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  border-radius: 4px;
+  border: 1px solid var(--tint);
+}
+
+.status-banner .dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.status-banner.si {
+  background: rgba(0, 169, 165, 0.08);
+  border-color: var(--accent);
+}
+.status-banner.si .dot {
+  background: var(--accent);
+}
+
+.status-banner.no {
+  background: rgba(9, 35, 39, 0.04);
+  border-color: var(--line);
+}
+.status-banner.no .dot {
+  background: var(--line);
+}
+
+.status-banner strong {
+  font-size: 0.98rem;
+}
+
+.status-banner span.detail {
+  color: var(--line);
+  font-size: 0.88rem;
+}

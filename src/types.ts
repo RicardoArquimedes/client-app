@@ -1,6 +1,7 @@
-// Tipos que reflejan los DTOs del backend PoliMarket.Api (System.Text.Json serializa en camelCase)
+// Types mirroring the PoliMarket.Api backend DTOs (System.Text.Json serializes as camelCase).
+// Field names stay as the backend sends them; only the type names are in English.
 
-export interface Cliente {
+export interface Client {
   idCliente: string;
   nombre: string;
   documento: string;
@@ -8,7 +9,7 @@ export interface Cliente {
   telefono: string;
 }
 
-export interface Producto {
+export interface Product {
   idProducto: string;
   nombre: string;
   descripcion: string;
@@ -16,25 +17,25 @@ export interface Producto {
   unidadMedida: string;
 }
 
-export interface DetalleVentaInput {
+export interface SaleDetailInput {
   idProducto: string;
   cantidad: number;
   precioUnitario: number;
 }
 
-export interface DetalleVenta extends DetalleVentaInput {
+export interface SaleDetail extends SaleDetailInput {
   subtotal: number;
 }
 
-export interface Venta {
+export interface Sale {
   idVenta: string;
   idVendedor: string;
   idCliente: string;
   fecha: string;
   total: number;
-  // El backend serializa el enum EstadoVenta como número (ver estadoLabel en App.tsx).
+  // The backend serializes the EstadoVenta enum as a number (see estadoLabel in lib/format.ts).
   estado: number;
-  detalles: DetalleVenta[];
+  detalles: SaleDetail[];
 }
 
 export interface ApiError {

@@ -1,3 +1,5 @@
+import "./Loader.css";
+
 type LoaderProps = {
   label?: string;
   size?: "sm" | "md";

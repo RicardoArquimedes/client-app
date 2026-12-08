@@ -1,0 +1,122 @@
+/* ---------- Registrar venta: dos columnas ---------- */
+
+.sale-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+@media (max-width: 720px) {
+  .sale-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.product-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--tint);
+}
+
+.product-row .product-name {
+  font-size: 0.95rem;
+}
+
+.product-row .product-unit {
+  color: var(--line);
+  font-size: 0.8rem;
+}
+
+.product-row .product-price {
+  font-family: var(--font-num);
+  font-size: 0.9rem;
+  color: var(--surface-dark);
+  text-align: right;
+  min-width: 5.5rem;
+}
+
+.product-row input[type="number"] {
+  width: 4.5rem;
+  height: 2.2rem;
+  text-align: center;
+  font-family: var(--font-num);
+}
+
+/* ---------- Ticket ---------- */
+
+.ticket {
+  background: var(--surface-dark);
+  color: var(--white);
+  border-radius: 6px;
+  padding: 1.5rem;
+  position: sticky;
+  top: 2rem;
+}
+
+.ticket h2 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0 0 1rem;
+  color: var(--white);
+}
+
+.ticket .empty {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.88rem;
+  padding: 1.5rem 0;
+  text-align: center;
+}
+
+.ticket .ticket-line {
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.18);
+}
+
+.ticket .ticket-line .cant {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.ticket .ticket-total {
+  margin: 1rem 0 1.25rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.ticket .ticket-total .label {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.ticket .ticket-total .value {
+  font-size: 1.3rem;
+}
+
+.ticket button {
+  width: 100%;
+}
+
+.ticket button:disabled {
+  background: rgba(255, 255, 255, 0.15);
+  color: rgba(255, 255, 255, 0.4);
+  cursor: not-allowed;
+}
+
+.feedback {
+  font-size: 0.88rem;
+  margin-top: 0.85rem;
+}
+
+.feedback.ok {
+  color: var(--accent);
+}
+
+.feedback.error {
+  color: #ffb199;
+}
